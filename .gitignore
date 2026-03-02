@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+fastapi-env/
+blog.db
+.env
+.DS_Store
